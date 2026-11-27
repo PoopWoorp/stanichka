@@ -1,0 +1,2489 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f1e6" />
+  <title>Станичка Ресторация — Ресторан кубанской кухни | Новороссийск</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="description" content="Ресторан кубанской кухни «Станичка Ресторация» в центре Новороссийска. Аутентичный казачий интерьер, борщ с пампушками, рулька, летняя веранда, живая музыка и банкетный зал на 150 мест. Ул. Сипягина, 23. Бронь: +7 (918) 058-00-40." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f7f1e6;
+      --bg-elevated: #fdfaf4;
+      --bg-card: rgba(253, 250, 244, 0.88);
+      --text: #241b14;
+      --text-muted: #665748;
+      --accent: #8f2d22;
+      --accent-hover: #a8372a;
+      --gold: #b68746;
+      --gold-soft: rgba(182, 135, 70, 0.22);
+      --border: rgba(88, 63, 42, 0.16);
+      --border-strong: rgba(143, 45, 34, 0.34);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container: 1180px;
+      --header-h: 84px;
+      --transition: 0.25s ease;
+      --brick-whitewash: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48' viewBox='0 0 96 48'%3E%3Cg fill='none'%3E%3Crect x='2' y='2' width='44' height='20' rx='2' fill='%23efe3cf' fill-opacity='0.52' stroke='%239b7856' stroke-opacity='0.22' stroke-width='1'/%3E%3Crect x='50' y='2' width='44' height='20' rx='2' fill='%23f6ecdc' fill-opacity='0.44' stroke='%239b7856' stroke-opacity='0.20' stroke-width='1'/%3E%3Crect x='-22' y='26' width='44' height='20' rx='2' fill='%23f4e8d5' fill-opacity='0.46' stroke='%239b7856' stroke-opacity='0.20' stroke-width='1'/%3E%3Crect x='26' y='26' width='44' height='20' rx='2' fill='%23eadbc4' fill-opacity='0.50' stroke='%239b7856' stroke-opacity='0.23' stroke-width='1'/%3E%3Crect x='74' y='26' width='44' height='20' rx='2' fill='%23f5ebda' fill-opacity='0.45' stroke='%239b7856' stroke-opacity='0.20' stroke-width='1'/%3E%3Cpath d='M3 3h42M51 3h42M27 27h42' stroke='%23ffffff' stroke-opacity='0.55' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+      --brick-hearth: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='22' viewBox='0 0 72 22'%3E%3Cg fill='none'%3E%3Crect x='1' y='1' width='33' height='9' rx='1.4' fill='%239f3d28' fill-opacity='0.55' stroke='%23e8d7be' stroke-opacity='0.65' stroke-width='1'/%3E%3Crect x='37' y='1' width='34' height='9' rx='1.4' fill='%23b5512e' fill-opacity='0.48' stroke='%23e8d7be' stroke-opacity='0.65' stroke-width='1'/%3E%3Crect x='-16' y='12' width='33' height='9' rx='1.4' fill='%23ad482b' fill-opacity='0.50' stroke='%23e8d7be' stroke-opacity='0.65' stroke-width='1'/%3E%3Crect x='20' y='12' width='33' height='9' rx='1.4' fill='%238f3322' fill-opacity='0.58' stroke='%23e8d7be' stroke-opacity='0.65' stroke-width='1'/%3E%3Crect x='56' y='12' width='33' height='9' rx='1.4' fill='%23b85630' fill-opacity='0.48' stroke='%23e8d7be' stroke-opacity='0.65' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: color var(--transition), border-color var(--transition), background-color var(--transition);
+      -webkit-tap-highlight-color: rgba(143, 45, 34, 0.16);
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(143, 45, 34, 0.16);
+    }
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    section[id] { scroll-margin-top: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 10px); }
+
+    /* Selective Kuban whitewashed & clay stove brick effects */
+    .brick-texture {
+      position: absolute;
+      inset: 0;
+      background-image: var(--brick-whitewash);
+      background-size: 96px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .brick-texture--edges {
+      opacity: 0.72;
+      -webkit-mask-image: radial-gradient(ellipse 84% 78% at 50% 45%, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.45) 56%, rgba(0, 0, 0, 0.95) 100%);
+      mask-image: radial-gradient(ellipse 84% 78% at 50% 45%, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.45) 56%, rgba(0, 0, 0, 0.95) 100%);
+    }
+    .brick-texture--side {
+      opacity: 0.68;
+      -webkit-mask-image: linear-gradient(125deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.32) 48%, rgba(0, 0, 0, 0.92) 100%);
+      mask-image: linear-gradient(125deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.32) 48%, rgba(0, 0, 0, 0.92) 100%);
+    }
+    .brick-texture--corner {
+      opacity: 0.64;
+      -webkit-mask-image: linear-gradient(160deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.24) 42%, transparent 78%);
+      mask-image: linear-gradient(160deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.24) 42%, transparent 78%);
+    }
+    .brick-hearth-course {
+      position: relative;
+      width: 100%;
+      height: 16px;
+      background-color: rgba(235, 220, 198, 0.72);
+      background-image: var(--brick-hearth);
+      background-size: 72px 22px;
+      background-position: center;
+      border-top: 1px solid rgba(143, 45, 34, 0.22);
+      border-bottom: 1px solid rgba(143, 45, 34, 0.18);
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .brick-hearth-course::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(247, 241, 230, 0.55) 0%, rgba(238, 126, 46, 0.22) 35%, rgba(255, 212, 134, 0.34) 50%, rgba(226, 98, 36, 0.20) 68%, rgba(247, 241, 230, 0.55) 100%);
+      animation: brickFireWash 6.4s ease-in-out infinite alternate;
+    }
+    @keyframes brickFireWash {
+      0%   { opacity: 0.55; transform: translateX(-4%); }
+      50%  { opacity: 0.95; transform: translateX(3%); }
+      100% { opacity: 0.72; transform: translateX(-2%); }
+    }
+
+    /* Kuban ornamental rushnyk accent line with subtle gleam */
+    .kuban-ornament {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      height: 10px;
+      opacity: 0.82;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10' viewBox='0 0 28 10'%3E%3Cpath d='M14 1 L18 5 L14 9 L10 5 Z' fill='%238f2d22'/%3E%3Cpath d='M0 5 L4 3 L4 7 Z M28 5 L24 3 L24 7 Z' fill='%23b68746'/%3E%3Ccircle cx='7' cy='5' r='1.1' fill='%23b68746'/%3E%3Ccircle cx='21' cy='5' r='1.1' fill='%23b68746'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+    }
+    .kuban-ornament::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 32%;
+      background: linear-gradient(90deg, transparent, rgba(242, 140, 48, 0.45), rgba(255, 242, 206, 0.92), rgba(214, 78, 36, 0.35), transparent);
+      transform: translateX(-120%);
+      animation: ornamentGleam 7.5s ease-in-out infinite;
+    }
+    @keyframes ornamentGleam {
+      0%, 20% { transform: translateX(-120%); }
+      65%, 100% { transform: translateX(460%); }
+    }
+
+    /* Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: '◆';
+      font-size: 8px;
+      color: var(--gold);
+      display: inline-block;
+      animation: diamondPulse 4s ease-in-out infinite;
+    }
+    @keyframes diamondPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; }
+      50% { transform: scale(1.22) rotate(45deg); opacity: 1; }
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    /* Buttons */
+    .btn {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 1px solid var(--accent);
+      white-space: nowrap;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s ease,
+                  border-color 0.3s ease,
+                  background-color 0.3s ease,
+                  color 0.3s ease;
+    }
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: -120%;
+      width: 60%;
+      height: 140%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 250, 240, 0.52) 50%, transparent 80%);
+      transform: skewX(-22deg);
+      transition: left 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .btn:hover::before { left: 150%; }
+    .btn-primary {
+      background: linear-gradient(135deg, #8f2d22 0%, #a53624 55%, #b84826 100%);
+      color: #fdfaf4;
+      box-shadow: 0 6px 20px rgba(143, 45, 34, 0.26), 0 0 14px rgba(232, 122, 42, 0.16), inset 0 1px 0 rgba(255, 236, 205, 0.32);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #a63425 0%, #bf4624 55%, #d66328 100%);
+      border-color: #c95226;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(168, 55, 34, 0.38), 0 0 24px rgba(240, 134, 48, 0.34), inset 0 1px 0 rgba(255, 240, 214, 0.45);
+    }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-outline {
+      background-color: rgba(253, 250, 244, 0.74);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+      background-color: rgba(143, 45, 34, 0.06);
+      box-shadow: 0 8px 22px rgba(143, 45, 34, 0.14);
+    }
+
+    /* Ambient sunlit crossfading photo background (bg1.png, bg2.png, bg3.png) */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background-color: #f3eadb;
+      pointer-events: none;
+    }
+    .bg-slide {
+      position: absolute;
+      inset: -4%;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0;
+      z-index: 1;
+      will-change: opacity, transform;
+      transition: opacity 2.8s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: scale(1.03);
+    }
+    .bg-slide.is-prev { z-index: 1; opacity: 0; }
+    .bg-slide.is-active { z-index: 2; opacity: 1; }
+    .bg-slide[data-slide="0"] { background-position: center 46%; filter: brightness(1.04) saturate(0.95) contrast(0.98); }
+    .bg-slide[data-slide="1"] { background-position: center 40%; filter: brightness(1.05) saturate(0.92) contrast(0.96); }
+    .bg-slide[data-slide="2"] { background-position: center 48%; filter: brightness(1.04) saturate(0.94) contrast(0.96); }
+    .bg-slide[data-slide="0"].is-zooming { animation: kenBurnsA 11s ease-out forwards; }
+    .bg-slide[data-slide="1"].is-zooming { animation: kenBurnsB 11s ease-out forwards; }
+    .bg-slide[data-slide="2"].is-zooming { animation: kenBurnsC 11s ease-out forwards; }
+    @keyframes kenBurnsA { 0% { transform: scale(1.02) translate3d(0%, 0%, 0); } 100% { transform: scale(1.10) translate3d(-1.2%, -0.8%, 0); } }
+    @keyframes kenBurnsB { 0% { transform: scale(1.09) translate3d(1.0%, 0.4%, 0); } 100% { transform: scale(1.02) translate3d(-0.8%, -0.4%, 0); } }
+    @keyframes kenBurnsC { 0% { transform: scale(1.02) translate3d(-0.8%, 0.6%, 0); } 100% { transform: scale(1.10) translate3d(1.0%, -0.6%, 0); } }
+
+    /* Sunlit wheat-gold & hearth firelight shimmer over photos */
+    .bg-shimmer {
+      position: absolute;
+      inset: -25%;
+      z-index: 3;
+      background:
+        radial-gradient(circle at 20% 25%, rgba(255, 224, 166, 0.50), transparent 48%),
+        radial-gradient(circle at 80% 75%, rgba(232, 128, 54, 0.34), transparent 50%),
+        radial-gradient(circle at 48% 92%, rgba(218, 92, 36, 0.28), transparent 46%),
+        radial-gradient(circle at 52% 45%, rgba(255, 246, 228, 0.40), transparent 62%);
+      mix-blend-mode: soft-light;
+      animation: ambientShimmer 14s ease-in-out infinite alternate;
+      will-change: transform, opacity;
+    }
+
+    /* Subtle rising heat-haze reflection from the hearth */
+    .bg-heat-haze {
+      position: absolute;
+      left: -10%;
+      right: -10%;
+      bottom: -8%;
+      height: 46%;
+      z-index: 5;
+      background:
+        radial-gradient(ellipse 68% 85% at 50% 100%, rgba(235, 118, 42, 0.22) 0%, rgba(206, 78, 30, 0.10) 42%, transparent 76%),
+        radial-gradient(ellipse 42% 68% at 24% 100%, rgba(245, 162, 62, 0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 42% 68% at 76% 100%, rgba(220, 88, 34, 0.16) 0%, transparent 70%);
+      animation: hearthBreath 5.4s ease-in-out infinite alternate;
+      will-change: transform, opacity;
+    }
+    @keyframes hearthBreath {
+      0%   { opacity: 0.62; transform: translate3d(0, 2%, 0) scaleY(0.96); }
+      35%  { opacity: 0.92; transform: translate3d(-0.6%, -0.5%, 0) scaleY(1.03); }
+      70%  { opacity: 0.74; transform: translate3d(0.7%, 1%, 0) scaleY(0.99); }
+      100% { opacity: 1;    transform: translate3d(-0.3%, -1.2%, 0) scaleY(1.06); }
+    }
+    @keyframes ambientShimmer {
+      0%   { transform: translate3d(-3%, -2%, 0) scale(1); opacity: 0.72; }
+      50%  { transform: translate3d(2%, 2%, 0) scale(1.06); opacity: 1; }
+      100% { transform: translate3d(4%, -3%, 0) scale(1.02); opacity: 0.8; }
+    }
+
+    /* Warm light linen veil for daylight readability */
+    .bg-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      background:
+        radial-gradient(ellipse at center, rgba(252, 247, 238, 0.50) 0%, rgba(244, 234, 217, 0.74) 100%),
+        linear-gradient(180deg, rgba(251, 245, 235, 0.62) 0%, rgba(250, 243, 231, 0.44) 38%, rgba(245, 236, 220, 0.78) 100%);
+    }
+
+    main, .footer { position: relative; z-index: 2; }
+
+    /* Ambient overlays */
+    .scroll-progress {
+      position: fixed;
+      top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+      left: 0;
+      width: 0%;
+      height: 3px;
+      z-index: 120;
+      background: linear-gradient(90deg, var(--gold), var(--accent), #c8523d);
+      box-shadow: 0 0 10px rgba(143, 45, 34, 0.35);
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+    .cursor-glow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 480px;
+      height: 480px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 3;
+      background: radial-gradient(circle, rgba(214, 165, 92, 0.16) 0%, rgba(182, 135, 70, 0.06) 40%, transparent 72%);
+      transform: translate3d(-9999px, -9999px, 0);
+      opacity: 0;
+      transition: opacity 0.45s ease;
+      will-change: transform;
+    }
+    .cursor-glow.is-visible { opacity: 1; }
+    /* Living hearth glow along the bottom edge of the viewport */
+    .hearth-edge-glow {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 190px;
+      z-index: 4;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .hearth-edge-glow::before,
+    .hearth-edge-glow::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      will-change: opacity, transform;
+    }
+    .hearth-edge-glow::before {
+      background:
+        radial-gradient(ellipse 72% 95% at 50% 108%, rgba(226, 98, 34, 0.24) 0%, rgba(238, 146, 56, 0.12) 45%, transparent 76%);
+      animation: emberPulseA 4.6s ease-in-out infinite alternate;
+    }
+    .hearth-edge-glow::after {
+      background:
+        radial-gradient(ellipse 38% 82% at 28% 112%, rgba(244, 152, 52, 0.22) 0%, transparent 72%),
+        radial-gradient(ellipse 40% 82% at 72% 112%, rgba(196, 62, 28, 0.18) 0%, transparent 72%);
+      animation: emberPulseB 6.1s ease-in-out infinite alternate;
+    }
+    @keyframes emberPulseA {
+      0%   { opacity: 0.55; transform: scaleX(0.97) translateY(6px); }
+      50%  { opacity: 0.92; transform: scaleX(1.02) translateY(0px); }
+      100% { opacity: 0.72; transform: scaleX(1.04) translateY(3px); }
+    }
+    @keyframes emberPulseB {
+      0%   { opacity: 0.45; transform: translateX(-1.5%) scaleY(0.95); }
+      50%  { opacity: 0.85; transform: translateX(1.2%) scaleY(1.06); }
+      100% { opacity: 0.62; transform: translateX(-0.8%) scaleY(1.0); }
+    }
+
+    /* Oven sparks, glowing coals & rising warm hearth steam */
+    #hearthCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    /* Header */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background-color: rgba(252, 248, 240, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .header.is-scrolled {
+      background-color: rgba(253, 250, 244, 0.95);
+      border-bottom-color: rgba(143, 45, 34, 0.22);
+      box-shadow: 0 8px 30px rgba(45, 30, 18, 0.09);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 20px; }
+    .brand { position: relative; display: inline-flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: auto;
+      height: 54px;
+      max-width: 58px;
+      object-fit: contain;
+      flex-shrink: 0;
+      mix-blend-mode: multiply;
+      filter: contrast(1.08);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
+    }
+    .brand:hover .brand-logo {
+      transform: scale(1.07) rotate(-1.5deg);
+      filter: contrast(1.14) drop-shadow(0 4px 10px rgba(143, 45, 34, 0.16));
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.08; }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text);
+      transition: color 0.3s ease;
+    }
+    .brand:hover .brand-name { color: var(--accent); }
+    .brand-sub {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+    .nav { display: flex; align-items: center; gap: 26px; }
+    .nav a {
+      position: relative;
+      padding: 6px 0;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), var(--gold), transparent);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav a:hover, .nav a.is-current { color: var(--accent); }
+    .nav a:hover::after, .nav a.is-current::after { transform: scaleX(1); }
+
+    .header-actions { display: flex; align-items: center; gap: 16px; }
+    .header-phone { font-size: 13.5px; letter-spacing: 0.04em; color: var(--text); font-weight: 600; white-space: nowrap; }
+    .header-phone:hover { color: var(--accent); }
+    .header-btn { padding: 11px 19px; font-size: 11px; }
+    .header-call-icon {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--border-strong);
+      color: var(--accent);
+      background-color: rgba(253, 250, 244, 0.8);
+      flex-shrink: 0;
+    }
+
+    .burger { display: none; flex-direction: column; gap: 5px; width: 28px; padding: 4px 0; }
+    .burger span { display: block; height: 1.5px; width: 100%; background-color: var(--text); transition: transform var(--transition), opacity var(--transition); }
+    .burger.is-open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .burger.is-open span:nth-child(2) { opacity: 0; }
+    .burger.is-open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    /* Mobile drawer */
+    .mobile-menu {
+      display: flex;
+      position: fixed;
+      inset: calc(var(--header-h) + env(safe-area-inset-top, 0px)) 0 0 0;
+      z-index: 99;
+      padding: 36px 24px calc(32px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--border);
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.28s ease;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background-color: rgba(251, 246, 237, 0.98);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .mobile-menu.open { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
+    .mobile-nav { display: flex; flex-direction: column; gap: 20px; }
+    .mobile-nav a {
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      color: var(--text);
+    }
+    .mobile-footer { display: flex; flex-direction: column; gap: 14px; }
+
+    /* Hero */
+    .hero {
+      padding: 144px 0 84px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .hero-frame {
+      border: 1px solid rgba(182, 135, 70, 0.44);
+      padding: clamp(32px, 5.5vw, 64px);
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(155deg, rgba(254, 251, 246, 0.86) 0%, rgba(248, 240, 227, 0.90) 100%);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 24px 68px rgba(48, 32, 18, 0.14), inset 0 0 0 6px rgba(253, 250, 244, 0.55);
+      animation: heroAura 7s ease-in-out infinite alternate;
+      transition: border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+    @keyframes heroAura {
+      0% { box-shadow: 0 24px 64px rgba(48, 32, 18, 0.13), inset 0 0 0 6px rgba(253, 250, 244, 0.55); border-color: rgba(182, 135, 70, 0.40); }
+      100% { box-shadow: 0 30px 78px rgba(143, 45, 34, 0.14), 0 0 34px rgba(182, 135, 70, 0.16), inset 0 0 0 6px rgba(253, 250, 244, 0.65); border-color: rgba(143, 45, 34, 0.36); }
+    }
+    .hero-frame::before, .hero-frame::after {
+      content: '';
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border-color: var(--accent);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .hero-frame::before { top: 8px; left: 8px; border-width: 2px 0 0 2px; }
+    .hero-frame::after { bottom: 8px; right: 8px; border-width: 0 2px 2px 0; }
+    .hero-top-gleam {
+      position: absolute;
+      top: 0;
+      left: -35%;
+      width: 35%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), #e06d2c, var(--accent), transparent);
+      animation: edgeGleam 6.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .hero-hearth-rim {
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      bottom: -14px;
+      height: 44px;
+      background: radial-gradient(ellipse at 50% 100%, rgba(232, 114, 40, 0.30) 0%, rgba(182, 135, 70, 0.14) 48%, transparent 76%);
+      pointer-events: none;
+      animation: heroHearthGlow 4.8s ease-in-out infinite alternate;
+    }
+    @keyframes heroHearthGlow {
+      0%   { opacity: 0.50; transform: scaleX(0.94); }
+      55%  { opacity: 0.92; transform: scaleX(1.03); }
+      100% { opacity: 0.68; transform: scaleX(0.98); }
+    }
+    @keyframes edgeGleam { 0% { left: -35%; opacity: 0; } 15% { opacity: 0.9; } 55% { left: 105%; opacity: 0.8; } 65%, 100% { left: 105%; opacity: 0; } }
+
+    .hero-frame > *:not(.brick-texture):not(.hero-top-gleam):not(.hero-hearth-rim):not(.hero-brick-ledge) {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-brick-ledge {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 11px;
+      z-index: 1;
+      opacity: 0.78;
+      background-image: var(--brick-hearth);
+      background-size: 64px 20px;
+      background-position: center bottom;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.85) 18%, rgba(0, 0, 0, 0.95) 50%, rgba(0, 0, 0, 0.85) 82%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.85) 18%, rgba(0, 0, 0, 0.95) 50%, rgba(0, 0, 0, 0.85) 82%, transparent 100%);
+      pointer-events: none;
+    }
+    .hero-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 36px;
+      margin-bottom: 44px;
+    }
+    .hero-top { display: flex; flex-direction: column; align-items: flex-start; max-width: 680px; }
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(3rem, 7.2vw, 5.6rem);
+      font-weight: 700;
+      line-height: 0.96;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      background: linear-gradient(112deg, #241b14 0%, #241b14 38%, #8f2d22 48%, #c9974c 52%, #241b14 62%, #241b14 100%);
+      background-size: 240% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: titleSheen 7.5s ease-in-out infinite;
+    }
+    @keyframes titleSheen {
+      0% { background-position: 115% 0; }
+      45%, 100% { background-position: -20% 0; }
+    }
+    .hero-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 22px;
+      letter-spacing: 0.04em;
+    }
+    .hero-lead {
+      font-size: clamp(1rem, 1.7vw, 1.12rem);
+      color: var(--text-muted);
+      font-weight: 400;
+      max-width: 600px;
+      margin-bottom: 32px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    /* Clean frameless crest emblem seamlessly printed onto warm parchment */
+    .hero-emblem {
+      position: relative;
+      flex-shrink: 0;
+      width: clamp(190px, 24vw, 285px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      animation: emblemFloat 6s ease-in-out infinite;
+    }
+    .hero-emblem::before {
+      content: '';
+      position: absolute;
+      inset: -18px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(238, 148, 56, 0.26) 0%, rgba(206, 98, 38, 0.10) 48%, transparent 74%);
+      pointer-events: none;
+      animation: emblemWarmth 5.2s ease-in-out infinite alternate;
+    }
+    @keyframes emblemWarmth {
+      0%   { opacity: 0.65; transform: scale(0.95); }
+      50%  { opacity: 1;    transform: scale(1.05); }
+      100% { opacity: 0.78; transform: scale(0.99); }
+    }
+    @keyframes emblemFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .hero-emblem img {
+      position: relative;
+      z-index: 1;
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      filter: contrast(1.12) brightness(1.03) drop-shadow(0 6px 14px rgba(48, 32, 18, 0.12));
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-emblem:hover img {
+      transform: scale(1.035);
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 12px 14px;
+      margin: -12px -14px;
+      border: 1px solid transparent;
+      transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+    }
+    .meta-item:hover {
+      border-color: rgba(182, 135, 70, 0.38);
+      background-color: rgba(255, 251, 244, 0.78);
+      transform: translateY(-2px);
+    }
+    .meta-label { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+    .meta-value { font-size: 15.5px; color: var(--text); font-weight: 600; }
+    .meta-sub { font-size: 13px; color: var(--text-muted); }
+
+    .hero-anim {
+      opacity: 0;
+      transform: translateY(22px);
+      filter: blur(4px);
+      animation: heroFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-anim-1 { animation-delay: 0.06s; }
+    .hero-anim-2 { animation-delay: 0.16s; }
+    .hero-anim-3 { animation-delay: 0.28s; }
+    .hero-anim-4 { animation-delay: 0.40s; }
+    .hero-anim-5 { animation-delay: 0.52s; }
+    @keyframes heroFadeUp {
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+
+    /* Sections */
+    .section {
+      padding: 92px 0;
+      border-bottom: 1px solid var(--border);
+      background-color: rgba(250, 244, 234, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .section#menu, .section#contacts { background-color: rgba(252, 248, 241, 0.86); }
+    .section#reviews { background-color: rgba(248, 241, 229, 0.84); }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px; flex-wrap: wrap; }
+    .section-note { max-width: 440px; font-size: 14.5px; color: var(--text-muted); }
+
+    /* Rich scroll reveal system */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.reveal-scale { transform: translateY(24px) scale(0.97); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0) scale(1); }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* Interactive sunlit spotlight cards */
+    .glow-card {
+      position: relative;
+      overflow: hidden;
+      --mx: 50%;
+      --my: 50%;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease;
+    }
+    .glow-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(320px circle at var(--mx) var(--my), rgba(214, 165, 92, 0.17), rgba(143, 45, 34, 0.04) 48%, transparent 75%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+    .glow-card:hover::after { opacity: 1; }
+    .glow-card:hover {
+      border-color: rgba(182, 135, 70, 0.56);
+      box-shadow: 0 18px 44px rgba(56, 36, 18, 0.12);
+    }
+
+    /* About */
+    .principles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .principle-card {
+      padding: 34px 30px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-card);
+    }
+    .principle-card > *:not(.brick-texture) { position: relative; z-index: 2; }
+    .principle-card .brick-texture {
+      opacity: 0.42;
+      transition: opacity 0.35s ease;
+    }
+    .principle-card:hover .brick-texture { opacity: 0.72; }
+    .principle-card.glow-card:hover { transform: translateY(-5px); background-color: rgba(255, 253, 249, 0.97); }
+    .principle-num {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 18px;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .principle-card:hover .principle-num { transform: translateX(6px); }
+    .principle-title {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .principle-text { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+    .features-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+    .feature-pill {
+      padding: 8px 15px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      background-color: rgba(253, 250, 244, 0.88);
+      border: 1px solid rgba(182, 135, 70, 0.36);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+    }
+    .feature-pill span { color: var(--accent); margin-right: 6px; }
+    .feature-pill:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      color: var(--accent);
+      box-shadow: 0 8px 18px rgba(143, 45, 34, 0.1);
+    }
+
+    /* Menu */
+    .menu-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .menu-tab {
+      padding: 10px 18px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background-color: rgba(253, 250, 244, 0.72);
+      border: 1px solid var(--border);
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .menu-tab:hover { color: var(--accent); border-color: var(--border-strong); transform: translateY(-2px); background-color: rgba(143, 45, 34, 0.05); }
+    .menu-tab.active { background-color: var(--accent); color: #fdfaf4; border-color: var(--accent); box-shadow: 0 6px 18px rgba(143, 45, 34, 0.24); }
+
+    .menu-category-block { margin-bottom: 50px; animation: menuBlockIn 0.52s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .menu-category-block:last-child { margin-bottom: 0; }
+    @keyframes menuBlockIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+    .menu-category-title {
+      position: relative;
+      font-family: var(--serif);
+      font-size: 31px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .menu-category-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 96px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--gold), transparent);
+    }
+    .menu-category-count { font-family: var(--sans); font-size: 11px; letter-spacing: 0.14em; color: var(--text-muted); white-space: nowrap; }
+    .menu-category-note {
+      font-size: 13.5px;
+      color: var(--text);
+      margin-bottom: 22px;
+      padding: 11px 16px;
+      border-left: 3px solid var(--gold);
+      background-color: rgba(182, 135, 70, 0.09);
+    }
+
+    .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 48px; margin-top: 20px; }
+    .dish {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 13px 15px;
+      margin: -13px -15px;
+      border: 1px solid transparent;
+      border-radius: 3px;
+      transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: dishIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation-delay: var(--d, 0ms);
+    }
+    @keyframes dishIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .dish:hover {
+      background-color: rgba(255, 252, 246, 0.94);
+      border-color: rgba(182, 135, 70, 0.36);
+      box-shadow: 0 10px 24px rgba(56, 36, 18, 0.08);
+      transform: translateX(5px);
+    }
+    .dish-head { display: flex; align-items: baseline; gap: 12px; }
+    .dish-name { font-size: 15.5px; font-weight: 600; color: var(--text); letter-spacing: 0.01em; transition: color 0.25s ease; }
+    .dish:hover .dish-name { color: var(--accent); }
+    .dish-dots { flex: 1; border-bottom: 1px dotted rgba(88, 63, 42, 0.32); transform: translateY(-4px); min-width: 16px; }
+    .dish-price { font-family: var(--serif); font-size: 22px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .dish-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .dish-meta.only-weight { justify-content: flex-end; }
+    .dish-weight { white-space: nowrap; color: #7e6d5d; font-size: 12px; font-weight: 500; }
+
+    .menu-footer-cta {
+      position: relative;
+      overflow: hidden;
+      margin-top: 44px;
+      padding: 24px 28px 24px 34px;
+      border: 1px solid rgba(182, 135, 70, 0.36);
+      background-color: rgba(253, 250, 244, 0.88);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .menu-footer-cta::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 10px;
+      background-image: var(--brick-hearth);
+      background-size: 48px 18px;
+      opacity: 0.82;
+      pointer-events: none;
+    }
+    .menu-footer-cta p { font-size: 14px; color: var(--text-muted); max-width: 620px; }
+    .menu-footer-cta strong { color: var(--text); }
+
+    /* Reviews section — large, crisp, no click required */
+    .reviews-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 18px;
+      background-color: rgba(253, 250, 244, 0.92);
+      border: 1px solid rgba(182, 135, 70, 0.42);
+      box-shadow: 0 8px 22px rgba(56, 36, 18, 0.06);
+    }
+    .reviews-score {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent);
+    }
+    .reviews-stars {
+      color: #d4962a;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      line-height: 1;
+      margin-bottom: 3px;
+    }
+    .reviews-meta { font-size: 12.5px; color: var(--text-muted); }
+
+    .reviews-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .review-card {
+      background-color: #ffffff;
+      border: 1px solid rgba(182, 135, 70, 0.36);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(48, 32, 18, 0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.35s ease,
+                  border-color 0.3s ease;
+    }
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(143, 45, 34, 0.42);
+      box-shadow: 0 20px 44px rgba(56, 36, 18, 0.13);
+    }
+    .review-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 22px;
+      background: linear-gradient(90deg, rgba(250, 244, 234, 0.95), rgba(253, 250, 244, 0.85));
+      border-bottom: 1px solid rgba(182, 135, 70, 0.22);
+    }
+    .review-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: rgba(143, 45, 34, 0.1);
+      border: 1px solid rgba(143, 45, 34, 0.26);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .review-author {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      line-height: 1.1;
+    }
+    .review-shot-wrap {
+      padding: 18px 22px 22px;
+      background-color: #ffffff;
+    }
+    .review-shot-wrap img {
+      display: block;
+      width: 100%;
+      max-width: 630px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    /* Banquets */
+    .banquet-box {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      padding: clamp(32px, 5vw, 56px);
+      background-color: var(--bg-card);
+      border: 1px solid rgba(182, 135, 70, 0.38);
+      align-items: center;
+    }
+    .banquet-box > *:not(.brick-texture) { position: relative; z-index: 2; }
+    .banquet-box::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 8px;
+      background-image: var(--brick-hearth);
+      background-size: 64px 18px;
+      opacity: 0.65;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .banquet-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px 24px; margin: 26px 0 30px; }
+    .banquet-list li { font-size: 14.5px; color: var(--text-muted); padding-left: 18px; position: relative; transition: color 0.25s ease, transform 0.25s ease; }
+    .banquet-list li::before { content: '◆'; position: absolute; left: 0; top: 1px; font-size: 8px; color: var(--accent); }
+    .banquet-list li:hover { color: var(--text); transform: translateX(3px); }
+    .banquet-side { border-left: 1px solid var(--border); padding-left: 40px; display: flex; flex-direction: column; gap: 24px; }
+    .stat-row { display: flex; flex-direction: column; gap: 4px; }
+    .stat-big { font-family: var(--serif); font-size: 40px; font-weight: 700; line-height: 1; color: var(--accent); transition: transform 0.3s ease; }
+    .stat-row:hover .stat-big { transform: translateX(4px); }
+    .stat-caption { font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+
+    /* Contacts */
+    .contacts-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 40px; align-items: stretch; }
+    .contacts-card {
+      position: relative;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: clamp(28px, 4vw, 42px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .contacts-card > *:not(.brick-texture) { position: relative; z-index: 2; }
+    .contact-group { padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .contact-group:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .contact-label { font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
+    .contact-value { font-size: 17px; color: var(--text); font-weight: 600; }
+    .contact-value a:hover { color: var(--accent); }
+    .contact-sub { font-size: 13.5px; color: var(--text-muted); margin-top: 4px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .link-chip {
+      padding: 9px 15px;
+      border: 1px solid var(--border-strong);
+      background-color: rgba(255, 253, 249, 0.85);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--text);
+      transition: all 0.25s ease;
+    }
+    .link-chip:hover {
+      border-color: var(--accent);
+      color: #fdfaf4;
+      background-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(143, 45, 34, 0.2);
+    }
+
+    .map-wrap {
+      border: 1px solid rgba(182, 135, 70, 0.38);
+      min-height: 440px;
+      background-color: #eee5d6;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(48, 32, 18, 0.08);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .map-wrap:hover {
+      border-color: var(--accent);
+      box-shadow: 0 16px 40px rgba(48, 32, 18, 0.14);
+    }
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+      border: 0;
+      display: block;
+      filter: sepia(12%) contrast(1.02);
+      transition: filter 0.35s ease;
+    }
+    .map-wrap:hover iframe { filter: none; }
+
+    /* Footer */
+    .footer {
+      position: relative;
+      padding: 40px 0;
+      background: linear-gradient(180deg, rgba(244, 236, 223, 0.94) 0%, rgba(240, 225, 206, 0.96) 100%);
+      border-top: 1px solid rgba(206, 96, 38, 0.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted); }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* Mobile bottom bar */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      background: rgba(252, 248, 240, 0.95);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(143, 45, 34, 0.22);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      gap: 10px;
+      box-shadow: 0 -6px 24px rgba(45, 30, 18, 0.08);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .mobile-bottom-bar.is-hidden { transform: translateY(100%); opacity: 0; pointer-events: none; }
+    .mobile-bottom-bar .btn { flex: 1; padding: 13px 12px; min-height: 46px; font-size: 11px; letter-spacing: 0.12em; gap: 8px; }
+
+    /* Modal (phone-only booking) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(36, 27, 20, 0.56);
+      backdrop-filter: blur(5px);
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .modal-overlay.open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .modal {
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--bg-elevated);
+      border: 1px solid rgba(182, 135, 70, 0.48);
+      padding: 36px;
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+      transform: translateY(20px) scale(0.96);
+      opacity: 0;
+      box-shadow: 0 28px 80px rgba(36, 24, 14, 0.28);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    }
+    .modal-handle {
+      display: none;
+      width: 42px;
+      height: 4px;
+      border-radius: 99px;
+      background-color: rgba(88, 63, 42, 0.26);
+      margin: 0 auto 18px;
+    }
+    .modal-overlay.open .modal { transform: translateY(0) scale(1); opacity: 1; }
+    .modal-close { position: absolute; top: 16px; right: 18px; font-size: 28px; line-height: 1; color: var(--text-muted); padding: 4px 8px; }
+    .modal-close:hover { color: var(--accent); }
+    .modal-title { font-family: var(--serif); font-size: 32px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 10px; padding-right: 28px; color: var(--text); }
+    .modal-desc { font-size: 14px; color: var(--text-muted); margin-bottom: 22px; line-height: 1.6; }
+    .booking-phone-box {
+      padding: 22px 20px;
+      border: 1px solid rgba(182, 135, 70, 0.42);
+      background-color: rgba(247, 241, 230, 0.85);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .booking-phone-label { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+    .booking-phone-number { display: inline-block; font-family: var(--serif); font-size: clamp(1.9rem, 5vw, 2.35rem); font-weight: 700; letter-spacing: 0.03em; color: var(--text); line-height: 1.2; }
+    .booking-phone-number:hover { color: var(--accent); }
+    .booking-phone-hours { margin-top: 10px; font-size: 13px; color: var(--text-muted); }
+    .booking-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .booking-actions .btn { width: 100%; padding: 14px 16px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-slide, .bg-shimmer, .bg-heat-haze, .hearth-edge-glow::before, .hearth-edge-glow::after, .hero-hearth-rim, .hero-emblem::before, .hero-anim, .reveal, .dish, .menu-category-block, .hero-top-gleam, .hero-title, .hero-frame, .hero-emblem, .kuban-ornament::after, .brick-hearth-course::after, .eyebrow::before {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+      #hearthCanvas, .cursor-glow, .hearth-edge-glow { display: none !important; }
+    }
+    @media (hover: none), (pointer: coarse) {
+      .dish:hover, .btn-primary:hover, .btn-outline:hover, .menu-tab:hover, .link-chip:hover, .principle-card.glow-card:hover, .stat-row:hover .stat-big, .review-card:hover, .feature-pill:hover { transform: none; }
+      .glow-card::after { display: none; }
+      .map-wrap iframe { filter: none; }
+    }
+
+    @media (max-width: 1020px) {
+      .nav, .header-phone { display: none; }
+      .burger { display: flex; width: 44px; height: 44px; padding: 12px 8px; justify-content: center; align-items: center; margin-right: -6px; }
+      .header-call-icon { display: inline-flex; width: 42px; height: 42px; }
+      .header-actions { gap: 10px; }
+      .hero { min-height: 100svh; }
+      .hero-header-row { flex-direction: column-reverse; align-items: flex-start; gap: 22px; margin-bottom: 32px; }
+      .hero-emblem { width: 170px; }
+      .hero-meta, .principles-grid, .menu-grid, .banquet-box, .contacts-grid { grid-template-columns: 1fr; }
+      .banquet-side { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 26px; flex-direction: row; flex-wrap: wrap; gap: 24px 40px; }
+    }
+
+    @media (max-width: 768px) {
+      :root { --header-h: 68px; }
+      .header { padding-top: env(safe-area-inset-top, 0px); }
+      .header-inner { gap: 10px; }
+      .section { backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+      .hero-frame { backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px); }
+      .mobile-menu { padding: 26px 20px calc(28px + env(safe-area-inset-bottom, 0px)); }
+      .mobile-nav { gap: 14px; }
+      .mobile-nav a { font-size: 25px; padding-bottom: 11px; }
+      .mobile-footer { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); }
+      .mobile-footer .btn { width: 100%; min-height: 48px; }
+      .brand { gap: 10px; }
+      .brand-logo { height: 42px; max-width: 46px; }
+      .brand-name { font-size: 20px; letter-spacing: 0.08em; }
+      .brand-sub { font-size: 8px; letter-spacing: 0.17em; }
+      .menu-tabs {
+        position: sticky;
+        top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+        z-index: 30;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        scroll-snap-type: x proximity;
+        gap: 8px;
+        margin: 0 -24px 28px;
+        padding: 11px 24px 12px;
+        background: rgba(252, 248, 241, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 4px 14px rgba(45, 30, 18, 0.05);
+      }
+      .menu-tabs::-webkit-scrollbar { display: none; }
+      .menu-tab { flex: 0 0 auto; scroll-snap-align: start; padding: 10px 15px; font-size: 11px; min-height: 40px; display: inline-flex; align-items: center; }
+      .menu-category-block { margin-bottom: 34px; }
+      .menu-category-title { font-size: 24px; padding-bottom: 10px; margin-bottom: 14px; }
+      .menu-grid { gap: 0; margin-top: 8px; }
+      .dish { margin: 0; padding: 14px 0; border: none; border-bottom: 1px solid rgba(88, 63, 42, 0.12); border-radius: 0; }
+      .dish:last-child { border-bottom: none; }
+      .dish:hover { background-color: transparent; border-color: rgba(88, 63, 42, 0.12); box-shadow: none; }
+      .dish-head { gap: 8px; }
+      .dish-name { font-size: 15px; line-height: 1.35; }
+      .dish-dots { min-width: 10px; }
+      .dish-price { font-size: 20px; }
+      .dish-meta { font-size: 13px; gap: 12px; }
+      .map-wrap, .map-wrap iframe { min-height: 300px; height: 300px; }
+    }
+
+    @media (max-width: 600px) {
+      :root { --header-h: 62px; }
+      .container { padding: 0 14px; }
+      .header-btn { display: none; }
+      .mobile-bottom-bar { display: flex; }
+      .hearth-edge-glow { bottom: 56px; height: 115px; opacity: 0.85; }
+      .brick-texture { background-size: 76px 38px; }
+      .brick-hearth-course { height: 13px; background-size: 56px 18px; }
+
+      /* Centered crest hero tailored for mobile screens */
+      .hero {
+        padding: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 16px) 0 36px;
+        min-height: auto;
+        align-items: flex-start;
+      }
+      .hero-frame {
+        padding: 24px 16px 26px;
+        box-shadow: 0 16px 42px rgba(48, 32, 18, 0.13), inset 0 0 0 4px rgba(253, 250, 244, 0.52);
+      }
+      .hero-frame::before, .hero-frame::after { width: 20px; height: 20px; }
+      .hero-header-row {
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+      .hero-top { align-items: center; width: 100%; }
+      .hero-emblem { width: 132px; padding: 2px; margin: 0 auto; }
+      .eyebrow { font-size: 10px; letter-spacing: 0.15em; margin-bottom: 10px; gap: 7px; }
+      .hero-title { font-size: clamp(2.35rem, 11.5vw, 3.1rem); margin-bottom: 6px; }
+      .hero-subtitle { font-size: 1.2rem; margin-bottom: 14px; }
+      .hero-lead { font-size: 14px; line-height: 1.55; margin-bottom: 22px; max-width: 100%; }
+      .hero-cta { flex-direction: column; width: 100%; gap: 10px; }
+      .hero-cta .btn { width: 100%; min-height: 48px; padding: 14px 18px; }
+      .hero-meta { gap: 0; padding-top: 16px; text-align: left; }
+      .meta-item { margin: 0; padding: 11px 0; border: none; border-bottom: 1px solid rgba(88, 63, 42, 0.12); gap: 3px; }
+      .meta-item:last-child { border-bottom: none; padding-bottom: 0; }
+      .meta-item:hover { border-color: rgba(88, 63, 42, 0.12); background-color: transparent; transform: none; }
+      .meta-label { font-size: 10px; }
+      .meta-value { font-size: 14.5px; }
+      .meta-sub { font-size: 12.5px; }
+
+      /* Sections & Typography */
+      .section { padding: 48px 0; }
+      .section-head { margin-bottom: 24px; gap: 12px; }
+      .section-title { font-size: clamp(1.7rem, 7.6vw, 2.2rem); }
+      .section-note { font-size: 13.5px; line-height: 1.55; }
+
+      /* About & balanced 2-column feature pills */
+      .principles-grid { gap: 14px; }
+      .principle-card { padding: 22px 16px; }
+      .principle-num { font-size: 28px; margin-bottom: 10px; }
+      .principle-title { font-size: 21px; margin-bottom: 8px; }
+      .principle-text { font-size: 13.5px; line-height: 1.6; }
+      .features-strip {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        margin-top: 20px;
+      }
+      .feature-pill {
+        padding: 9px 10px;
+        font-size: 11.5px;
+        line-height: 1.3;
+        letter-spacing: 0.02em;
+        display: flex;
+        align-items: center;
+      }
+
+      /* Menu & Dishes */
+      .menu-tabs { margin: 0 -14px 22px; padding: 10px 14px 11px; }
+      .menu-category-title { font-size: 22px; gap: 10px; }
+      .menu-category-note { font-size: 12.5px; padding: 9px 12px; margin-bottom: 14px; }
+      .dish { padding: 13px 0; gap: 6px; }
+      .dish-name { font-size: 14.5px; }
+      .dish-meta { flex-direction: column; align-items: flex-start; gap: 4px; font-size: 12.5px; }
+      .dish-meta.only-weight { align-items: flex-start; }
+      .dish-weight {
+        display: inline-block;
+        padding: 2px 8px;
+        font-size: 11px;
+        background-color: rgba(182, 135, 70, 0.12);
+        border-radius: 3px;
+        color: #745f4b;
+      }
+      .menu-footer-cta { padding: 18px 16px 18px 24px; margin-top: 28px; gap: 14px; }
+      .menu-footer-cta p { font-size: 13.5px; }
+      .menu-footer-cta .btn { width: 100%; min-height: 46px; }
+
+      /* Reviews: maximize screenshot width on mobile for crisp reading */
+      .reviews-summary { width: 100%; padding: 12px 14px; }
+      .reviews-score { font-size: 30px; }
+      .reviews-list { gap: 18px; }
+      .review-card { border-radius: 10px; }
+      .review-card-head { padding: 11px 14px; gap: 10px; }
+      .review-avatar { width: 30px; height: 30px; }
+      .review-author { font-size: 19px; }
+      .review-shot-wrap { padding: 8px 8px 12px; }
+
+      /* Banquets */
+      .banquet-box { padding: 24px 16px 22px; gap: 24px; }
+      .banquet-list, .booking-actions { grid-template-columns: 1fr; }
+      .banquet-list { margin: 18px 0 22px; gap: 9px; }
+      .banquet-list li { font-size: 14px; }
+      .banquet-box .btn, .booking-actions .btn { width: 100%; min-height: 48px; }
+      .banquet-side { padding-top: 20px; gap: 16px 18px; display: grid; grid-template-columns: 1fr 1fr; }
+      .banquet-side .stat-row:nth-child(3) {
+        grid-column: 1 / -1;
+        padding-top: 12px;
+        border-top: 1px solid rgba(88, 63, 42, 0.12);
+      }
+      .stat-big { font-size: 28px; }
+      .stat-caption { font-size: 11px; }
+
+      /* Contacts */
+      .contacts-grid { gap: 20px; }
+      .contacts-card { padding: 22px 16px; gap: 16px; }
+      .contact-group { padding-bottom: 14px; }
+      .contact-value { font-size: 16px; }
+      .contact-value a { display: inline-flex; align-items: center; min-height: 40px; font-size: 18px; }
+      .contact-sub { font-size: 13px; }
+      .contact-links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .link-chip { text-align: center; padding: 11px 10px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; }
+      .link-chip:last-child { grid-column: 1 / -1; }
+      .map-wrap, .map-wrap iframe { min-height: 270px; height: 270px; border-radius: 8px; }
+
+      /* Footer & Bottom Bar */
+      .footer { padding: 28px 0 calc(84px + env(safe-area-inset-bottom, 0px)); }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 14px; font-size: 12.5px; }
+      .footer-links { gap: 10px 16px; }
+      .footer-links a { padding: 4px 0; }
+      .mobile-bottom-bar { padding: 9px 14px calc(9px + env(safe-area-inset-bottom, 0px)); gap: 8px; }
+      .mobile-bottom-bar .btn { min-height: 46px; padding: 12px 10px; font-size: 11px; }
+
+      /* Bottom-sheet booking modal */
+      .modal-overlay { align-items: flex-end; padding: 0; }
+      .modal {
+        max-width: 100%;
+        max-height: 92dvh;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        border-radius: 18px 18px 0 0;
+        padding: 14px 16px calc(22px + env(safe-area-inset-bottom, 0px));
+        transform: translateY(40px);
+      }
+      .modal-handle { display: block; }
+      .modal-overlay.open .modal { transform: translateY(0); }
+      .modal-close { top: 10px; right: 10px; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+      .modal-title { font-size: 25px; padding-right: 36px; }
+      .booking-phone-box { padding: 18px 14px; }
+    }
+
+    @media (max-width: 375px) {
+      .brand-logo { height: 38px; max-width: 42px; }
+      .brand-name { font-size: 18px; letter-spacing: 0.06em; }
+      .brand-sub { font-size: 7.5px; letter-spacing: 0.14em; }
+      .hero-emblem { width: 118px; }
+      .hero-title { font-size: 2.2rem; }
+      .features-strip { grid-template-columns: 1fr; }
+      .dish-dots { display: none; }
+      .dish-head { justify-content: space-between; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AMBIENT CROSSFADING PHOTO BACKGROUND (bg1.png, bg2.png, bg3.png) -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-slide is-active is-zooming" data-slide="0" style="background-image: url('bg1.png');"></div>
+    <div class="bg-slide" data-slide="1" style="background-image: url('bg2.png');"></div>
+    <div class="bg-slide" data-slide="2" style="background-image: url('bg3.png');"></div>
+    <div class="bg-shimmer"></div>
+    <div class="bg-veil"></div>
+    <div class="bg-heat-haze"></div>
+  </div>
+  <div class="hearth-edge-glow" aria-hidden="true"></div>
+  <canvas id="hearthCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ресторация Станичка">
+        <img src="logo.png" alt="Логотип ресторана Станичка Ресторация" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Станичка</span>
+          <span class="brand-sub">Кубанская ресторация</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О ресторане</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#banquets">Банкеты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79180580040" class="header-phone">+7 (918) 058-00-40</a>
+        <a href="tel:+79180580040" class="header-call-icon" aria-label="Позвонить в ресторан">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-primary header-btn" data-open-modal>Забронировать</button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-nav">
+      <a href="#about" class="mobile-link">О ресторане</a>
+      <a href="#menu" class="mobile-link">Меню</a>
+      <a href="#reviews" class="mobile-link">Отзывы</a>
+      <a href="#banquets" class="mobile-link">Банкеты</a>
+      <a href="#contacts" class="mobile-link">Контакты</a>
+    </nav>
+    <div class="mobile-footer">
+      <a href="tel:+79180580040" class="contact-value">+7 (918) 058-00-40</a>
+      <span class="meta-sub">ул. Сипягина, 23 · Ежедневно 11:00 – 00:00</span>
+      <button type="button" class="btn btn-primary" data-open-modal>Забронировать стол</button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame glow-card">
+          <span class="brick-texture brick-texture--edges" aria-hidden="true"></span>
+          <span class="hero-top-gleam" aria-hidden="true"></span>
+          <span class="hero-brick-ledge" aria-hidden="true"></span>
+          <span class="hero-hearth-rim" aria-hidden="true"></span>
+          <div class="hero-header-row">
+            <div class="hero-top">
+              <span class="eyebrow hero-anim hero-anim-1">Новороссийск · ул. Сипягина, 23</span>
+              <h1 class="hero-title hero-anim hero-anim-2">Станичка</h1>
+              <div class="hero-subtitle hero-anim hero-anim-2">Ресторация кубанской кухни</div>
+              <p class="hero-lead hero-anim hero-anim-3">
+                Аутентичная атмосфера кубанской казачьей станицы в центре Новороссийска. Домашний борщ с пампушками и салом, своя пекарня, фирменные наливки, летняя веранда и вечера с живой музыкой.
+              </p>
+              <div class="hero-cta hero-anim hero-anim-4">
+                <a href="#menu" class="btn btn-primary">Открыть меню</a>
+                <button type="button" class="btn btn-outline" data-open-modal>Забронировать стол</button>
+              </div>
+            </div>
+            <div class="hero-emblem hero-anim hero-anim-3">
+              <img src="logo.png" alt="Герб Станичка Ресторация" />
+            </div>
+          </div>
+
+          <div class="hero-meta hero-anim hero-anim-5">
+            <div class="meta-item">
+              <span class="meta-label">Режим работы</span>
+              <span class="meta-value">Ежедневно: 11:00 – 00:00</span>
+              <span class="meta-sub">Без выходных · Бронь столов по телефону</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Оценка гостей</span>
+              <span class="meta-value">4.9 ★ — высокая оценка</span>
+              <span class="meta-sub">Более 1 260 отзывов и оценок</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Гостеприимство</span>
+              <span class="meta-value">150 мест · Веранда · Своя пекарня</span>
+              <span class="meta-sub">Основной зал · Навынос и доставка</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kuban-ornament" aria-hidden="true"></div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">О ресторации</span>
+            <h2 class="section-title">Хлебосольная Кубань в центре города</h2>
+          </div>
+          <p class="section-note">
+            Интерьер казачьей станицы, домашние рецепты и тёплый семейный приём — место, куда приходят за щедрым столом и душевным праздником.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card glow-card reveal reveal-scale reveal-delay-1">
+            <span class="brick-texture brick-texture--corner" aria-hidden="true"></span>
+            <div class="principle-num">01</div>
+            <h3 class="principle-title">Щедрая кубанская кухня</h3>
+            <p class="principle-text">
+              Готовим по традиционным рецептам: наваристый борщ с пампушками и салом, запечённая свиная рулька, домашние вареники, голубцы, свежая выпечка из собственной пекарни и фирменные наливки.
+            </p>
+          </article>
+          <article class="principle-card glow-card reveal reveal-scale reveal-delay-2">
+            <span class="brick-texture brick-texture--corner" aria-hidden="true"></span>
+            <div class="principle-num">02</div>
+            <h3 class="principle-title">Душа станицы и живая музыка</h3>
+            <p class="principle-text">
+              Проводим тематические вечера и концерты с гармонью, песнями и танцами. В зале можно примерить традиционные казачьи костюмы и сделать памятные фотографии всей семьёй.
+            </p>
+          </article>
+          <article class="principle-card glow-card reveal reveal-scale reveal-delay-3">
+            <span class="brick-texture brick-texture--corner" aria-hidden="true"></span>
+            <div class="principle-num">03</div>
+            <h3 class="principle-title">Зал, веранда и уют для всех</h3>
+            <p class="principle-text">
+              Просторный зал, отдельный уютный мини-зал для небольших компаний, летняя веранда, бесплатная парковка, детская анимация по праздникам и дружелюбное отношение к гостям с питомцами.
+            </p>
+          </article>
+        </div>
+
+        <div class="features-strip reveal">
+          <div class="feature-pill"><span>◆</span>Своя пекарня</div>
+          <div class="feature-pill"><span>◆</span>Летняя веранда</div>
+          <div class="feature-pill"><span>◆</span>Живая музыка и гармонь</div>
+          <div class="feature-pill"><span>◆</span>Казачьи костюмы для фото</div>
+          <div class="feature-pill"><span>◆</span>Детская анимация</div>
+          <div class="feature-pill"><span>◆</span>Бесплатная парковка</div>
+          <div class="feature-pill"><span>◆</span>Можно с питомцами</div>
+          <div class="feature-pill"><span>◆</span>Навынос и доставка</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kuban-ornament" aria-hidden="true"></div>
+
+    <!-- MENU -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Кухня и бар</span>
+            <h2 class="section-title">Меню ресторации</h2>
+          </div>
+          <p class="section-note">
+            Традиционные хиты кубанской кухни, домашняя выпечка и фирменные наливки. Наличие сезонных и постных блюд уточняйте в зале или по телефону +7 (918) 058-00-40.
+          </p>
+        </div>
+
+        <div class="menu-tabs reveal" id="menuTabs" role="tablist" aria-label="Разделы меню"></div>
+        <div id="menuContainer"></div>
+
+        <div class="menu-footer-cta reveal">
+          <p>
+            <strong>Полная карта блюд, постное меню и сезонные предложения</strong> всегда ждут вас в зале ресторации.
+          </p>
+          <button type="button" class="btn btn-outline" data-open-modal>
+            Забронировать стол
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="kuban-ornament" aria-hidden="true"></div>
+
+    <!-- REVIEWS (o1.png, o2.png, o3.png — full readable view, no click needed) -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Живые впечатления</span>
+            <h2 class="section-title">Отзывы наших гостей</h2>
+          </div>
+          <div class="reviews-summary">
+            <span class="reviews-score" data-count="4.9" data-decimals="1">4.9</span>
+            <div>
+              <div class="reviews-stars" aria-label="Рейтинг 5 из 5">★★★★★</div>
+              <div class="reviews-meta">Более 1 260 оценок гостей</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-list">
+          <article class="review-card reveal reveal-scale reveal-delay-1">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o1.png" alt="Отзыв гостя о ресторации Станичка" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-scale reveal-delay-2">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o2.png" alt="Отзыв гостя о ресторации Станичка" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-scale reveal-delay-3">
+            <div class="review-card-head">
+              <span class="review-avatar" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="review-author">Гость</span>
+            </div>
+            <div class="review-shot-wrap">
+              <img src="o3.png" alt="Отзыв гостя о ресторации Станичка" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="kuban-ornament" aria-hidden="true"></div>
+
+    <!-- BANQUETS -->
+    <section class="section" id="banquets">
+      <div class="container">
+        <div class="banquet-box glow-card reveal">
+          <span class="brick-texture brick-texture--side" aria-hidden="true"></span>
+          <div>
+            <span class="eyebrow">Праздники по-кубански</span>
+            <h2 class="section-title">Банкеты, свадьбы и вечеринки</h2>
+            <p class="section-note" style="margin-top: 16px; max-width: 560px;">
+              Организуем яркие и душевные торжества — от тёплого семейного ужина в отдельном камерном мини-зале до масштабной свадьбы или корпоратива с живой музыкой и гармонью.
+            </p>
+            <ul class="banquet-list">
+              <li>Свадьбы и юбилеи</li>
+              <li>Яркие вечеринки и корпоративы</li>
+              <li>Семейные и детские праздники</li>
+              <li>Отдельный мини-зал для компаний</li>
+              <li>Живая музыка, песни и танцы</li>
+              <li>Индивидуальное банкетное меню</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-open-modal="banquet">Обсудить банкет</button>
+          </div>
+
+          <div class="banquet-side">
+            <div class="stat-row">
+              <span class="stat-big" data-count="150" data-decimals="0">150</span>
+              <span class="stat-caption">Посадочных мест в ресторане</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-big"><span data-count="4.9" data-decimals="1">4.9</span> ★</span>
+              <span class="stat-caption">Средняя оценка гостей</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-big">11:00 – 00:00</span>
+              <span class="stat-caption">Ежедневно без выходных</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="kuban-ornament" aria-hidden="true"></div>
+
+    <!-- CONTACTS -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Ждём в гости</span>
+            <h2 class="section-title">Контакты и как добраться</h2>
+          </div>
+          <p class="section-note">
+            На вечера с живой музыкой, пятницу и выходные бронь столов обязательна — звоните заранее.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-card glow-card reveal reveal-delay-1">
+            <span class="brick-texture brick-texture--corner" aria-hidden="true"></span>
+            <div class="contact-group">
+              <div class="contact-label">Адрес</div>
+              <div class="contact-value">г. Новороссийск, ул. Сипягина, 23</div>
+              <div class="contact-sub">Центральный район · Бесплатная парковка</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Телефон и бронирование</div>
+              <div class="contact-value"><a href="tel:+79180580040">+7 (918) 058-00-40</a></div>
+              <div class="contact-sub">Бронь столиков, банкетов и заказы навынос — по телефону</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Режим работы</div>
+              <div class="contact-value">Ежедневно: 11:00 – 00:00</div>
+              <div class="contact-sub">Ждём вас каждый день без выходных</div>
+            </div>
+
+            <div class="contact-group">
+              <div class="contact-label">Мы в соцсетях</div>
+              <div class="contact-links">
+                <a class="link-chip" href="https://vk.com/stanichnye_vedomosti" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+                <a class="link-chip" href="https://t.me/stanichnye_vedomosti" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a class="link-chip" href="https://yandex.ru/maps/org/stanichka_restoratsiya/1695492220/" target="_blank" rel="noopener noreferrer">Проложить маршрут</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-wrap reveal reveal-delay-2">
+            <iframe
+              title="Расположение ресторана Станичка Ресторация"
+              src="https://yandex.ru/map-widget/v1/?mode=poi&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1695492220&z=16"
+              allowfullscreen="true"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="brick-hearth-course" aria-hidden="true"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> «Станичка Ресторация», Новороссийск. Кубанская кухня и гостеприимство.</div>
+      <div class="footer-links">
+        <a href="#about">О ресторане</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#banquets">Банкеты</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK ACTION BAR -->
+  <div class="mobile-bottom-bar" id="mobileBottomBar" aria-label="Быстрые действия">
+    <a href="tel:+79180580040" class="btn btn-outline">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Позвонить</span>
+    </a>
+    <button type="button" class="btn btn-primary" data-open-modal>Забронировать</button>
+  </div>
+
+  <!-- BOOKING MODAL (PHONE ONLY) -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <span class="modal-handle" aria-hidden="true"></span>
+      <button type="button" class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+      <h3 class="modal-title" id="modalTitle">Бронирование стола</h3>
+      <p class="modal-desc" id="modalDesc">Бронирование доступно только по звонку. Позвоните администратору «Станички», чтобы выбрать стол в основном зале или на веранде.</p>
+      <div class="booking-phone-box">
+        <span class="booking-phone-label">Телефон администратора</span>
+        <a href="tel:+79180580040" class="booking-phone-number">+7 (918) 058-00-40</a>
+        <div class="booking-phone-hours">Ежедневно: 11:00 – 00:00 · ул. Сипягина, 23</div>
+      </div>
+      <div class="booking-actions">
+        <a href="tel:+79180580040" class="btn btn-primary">Позвонить</a>
+        <button type="button" class="btn btn-outline" id="copyPhoneBtn">Скопировать номер</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MENU_DATA = [
+      {
+        id: 'hits',
+        title: 'Фирменные хиты',
+        note: 'Любимые блюда гостей «Станичка Ресторация».',
+        items: [
+          { name: 'Сумка казака', desc: 'Буженина, рулет куриный, язык отварной, пряный шпик, горчица, хрен, гренки', weight: 'Холодная закуска', price: '-' },
+          { name: 'Салат «Темрюкский» с языком и тыквой', desc: 'Язык говяжий, лист салата, руккола, черри, тыква, семечки тыквы, соус азиатский', weight: 'Салат', price: '-' },
+          { name: 'Борщ с пампушкой и салом', desc: 'Подаётся с салом, зелёным луком, чесноком, зеленью, горячей пампушкой и сметаной', weight: 'Суп', price: '-' },
+          { name: 'Драники картофельные', desc: 'Румяные домашние драники, подаются со сметаной', weight: 'Горячая закуска', price: '-' },
+          { name: 'Рулька свиная запечённая с квашеной капустой', desc: 'Подаётся с квашеной капустой и зернистой горчицей', weight: 'Горячее блюдо', price: '-' },
+          { name: 'Блинный десерт с творожным муссом и ягодами', desc: 'Нежный домашний десерт из собственной пекарни', weight: 'Десерт', price: '-' },
+          { name: 'Фирменные наливки', desc: 'Лимонная, Хреновуха, Смородиновая, Вишнёвая, Перцово-медовая', weight: '50 мл', price: '-' }
+        ]
+      },
+      {
+        id: 'kuban-kitchen',
+        title: 'Кубанская кухня и гриль',
+        items: [
+          { name: 'Домашние вареники', desc: 'Традиционная лепка, подаются со сметаной и зеленью', weight: 'Кубанская классика', price: '-' },
+          { name: 'Голубцы по-домашнему', desc: 'Сочные голубцы в ароматном соусе по станичному рецепту', weight: 'Горячее блюдо', price: '-' },
+          { name: 'Наваристая уха', desc: 'Классический рыбный суп на ароматном бульоне', weight: 'Суп', price: '-' },
+          { name: 'Черноморские мидии и рапаны', desc: 'В нежном сливочном или пряном томатном соусе', weight: 'Морепродукты', price: '-' },
+          { name: 'Шашлык и люля-кебаб на гриле', desc: 'Мясо на углях с травами и свежими овощами', weight: 'Блюда на гриле', price: '-' },
+          { name: 'Домашние пельмени', desc: 'Ручной лепки со сливочным маслом или сметаной', weight: 'Горячее блюдо', price: '-' }
+        ]
+      },
+      {
+        id: 'bakery-drinks',
+        title: 'Своя пекарня и напитки',
+        items: [
+          { name: 'Блинный десерт с творожным муссом и ягодами', desc: 'Подаётся с ягодным соусом', weight: 'Десерт', price: '-' },
+          { name: 'Домашние сырники и оладьи', desc: 'Из собственной пекарни, к чаю и кофе', weight: 'Выпечка и десерты', price: '-' },
+          { name: 'Фирменные наливки (5 вкусов)', desc: 'Лимонная, Хреновуха, Смородиновая, Вишнёвая, Перцово-медовая', weight: '50 мл', price: '-' },
+          { name: 'Кофе навынос и чайная карта', desc: 'Свежесваренный кофе и ароматные травяные сборы', weight: 'Напитки', price: '-' }
+        ]
+      }
+    ];
+
+    const tabsEl = document.getElementById('menuTabs');
+    const containerEl = document.getElementById('menuContainer');
+    let activeCategory = 'all';
+
+    function renderMenu(scrollActiveTab = false) {
+      tabsEl.innerHTML = '';
+
+      function selectCategory(catId) {
+        activeCategory = catId;
+        renderMenu(true);
+        if (window.innerWidth <= 768) {
+          const menuSection = document.getElementById('menu');
+          if (menuSection) {
+            const headerEl = document.querySelector('.header');
+            const offset = headerEl ? headerEl.offsetHeight : 66;
+            const top = menuSection.getBoundingClientRect().top + window.scrollY - offset;
+            if (window.scrollY > top + 80) window.scrollTo({ top, behavior: 'smooth' });
+          }
+        }
+      }
+
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'menu-tab' + (activeCategory === 'all' ? ' active' : '');
+      allBtn.textContent = 'Все разделы';
+      allBtn.onclick = () => selectCategory('all');
+      tabsEl.appendChild(allBtn);
+
+      MENU_DATA.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'menu-tab' + (activeCategory === cat.id ? ' active' : '');
+        btn.textContent = cat.title;
+        btn.onclick = () => selectCategory(cat.id);
+        tabsEl.appendChild(btn);
+      });
+
+      if (scrollActiveTab && window.innerWidth <= 768) {
+        const activeBtn = tabsEl.querySelector('.menu-tab.active');
+        if (activeBtn && activeBtn.scrollIntoView) {
+          activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      }
+
+      const list = activeCategory === 'all' ? MENU_DATA : MENU_DATA.filter(c => c.id === activeCategory);
+      containerEl.innerHTML = list.map(cat => `
+        <div class="menu-category-block">
+          <h3 class="menu-category-title">
+            <span>${cat.title}</span>
+            <span class="menu-category-count">${cat.items.length} поз.</span>
+          </h3>
+          ${cat.note ? `<div class="menu-category-note">${cat.note}</div>` : ''}
+          <div class="menu-grid">
+            ${cat.items.map((item, idx) => `
+              <div class="dish" style="--d: ${Math.min(idx * 45, 380)}ms;">
+                <div class="dish-head">
+                  <span class="dish-name">${item.name}</span>
+                  <span class="dish-dots"></span>
+                  <span class="dish-price">${item.price}</span>
+                </div>
+                <div class="dish-meta ${item.desc ? '' : 'only-weight'}">
+                  ${item.desc ? `<span>${item.desc}</span>` : ''}
+                  <span class="dish-weight">${item.weight}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    renderMenu();
+
+    // Smooth crossfading Ken Burns background slideshow (bg1.png, bg2.png, bg3.png)
+    (function initAmbientSlideshow() {
+      const slides = Array.from(document.querySelectorAll('.bg-slide'));
+      if (!slides.length) return;
+      let currentIndex = 0;
+      setInterval(() => {
+        const nextIndex = (currentIndex + 1) % slides.length;
+        const prevSlide = slides[currentIndex];
+        const nextSlide = slides[nextIndex];
+        nextSlide.classList.remove('is-zooming', 'is-prev');
+        void nextSlide.offsetWidth;
+        nextSlide.classList.add('is-zooming', 'is-active');
+        prevSlide.classList.remove('is-active');
+        prevSlide.classList.add('is-prev');
+        setTimeout(() => {
+          if (!prevSlide.classList.contains('is-active')) prevSlide.classList.remove('is-prev', 'is-zooming');
+        }, 2900);
+        currentIndex = nextIndex;
+      }, 7000);
+    })();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile drawer
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileBottomBar = document.getElementById('mobileBottomBar');
+    function setMobileMenuState(isOpen) {
+      mobileMenu.classList.toggle('open', isOpen);
+      burgerBtn.classList.toggle('is-open', isOpen);
+      burgerBtn.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+      if (mobileBottomBar) mobileBottomBar.classList.toggle('is-hidden', isOpen);
+    }
+    burgerBtn.addEventListener('click', () => setMobileMenuState(!mobileMenu.classList.contains('open')));
+    document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => setMobileMenuState(false)));
+
+    // Phone-only booking modal
+    const modal = document.getElementById('bookingModal');
+    const closeModalBtn = document.getElementById('closeModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+
+    function openModal(preset) {
+      setMobileMenuState(false);
+      if (preset === 'banquet') {
+        modalTitle.textContent = 'Банкеты и торжества';
+        modalDesc.textContent = 'Обсуждение банкетного меню, рассадки до 150 гостей и свободных дат — по звонку администратору ресторации.';
+      } else {
+        modalTitle.textContent = 'Бронирование стола';
+        modalDesc.textContent = 'Бронирование доступно только по звонку. Позвоните администратору «Станички», чтобы выбрать стол в основном зале или на веранде.';
+      }
+      if (copyPhoneBtn) copyPhoneBtn.textContent = 'Скопировать номер';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      if (mobileBottomBar) mobileBottomBar.classList.add('is-hidden');
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (mobileBottomBar) mobileBottomBar.classList.remove('is-hidden');
+    }
+    document.querySelectorAll('[data-open-modal]').forEach(btn => btn.addEventListener('click', () => openModal(btn.getAttribute('data-open-modal'))));
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+    if (copyPhoneBtn) {
+      copyPhoneBtn.addEventListener('click', async () => {
+        const phone = '+7 (918) 058-00-40';
+        try {
+          await navigator.clipboard.writeText(phone);
+          copyPhoneBtn.textContent = 'Номер скопирован';
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = phone;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          copyPhoneBtn.textContent = 'Номер скопирован';
+        }
+        setTimeout(() => { copyPhoneBtn.textContent = 'Скопировать номер'; }, 2200);
+      });
+    }
+
+    // Scroll progress & active nav highlight
+    (function initScrollEffects() {
+      const header = document.querySelector('.header');
+      const progressBar = document.getElementById('scrollProgress');
+      const navLinks = Array.from(document.querySelectorAll('.nav a[href^="#"]'));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+      function onScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        if (progressBar) progressBar.style.width = pct.toFixed(2) + '%';
+        if (header) header.classList.toggle('is-scrolled', scrollTop > 24);
+        let currentId = '';
+        sections.forEach(sec => { if (sec.getBoundingClientRect().top <= 180) currentId = '#' + sec.id; });
+        navLinks.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === currentId));
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    // Scroll reveal observer + animated counters
+    (function initRevealAndCounters() {
+      const els = document.querySelectorAll('.reveal');
+      const counters = document.querySelectorAll('[data-count]');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function animateCounter(el) {
+        if (el.dataset.counted) return;
+        el.dataset.counted = '1';
+        const target = parseFloat(el.dataset.count);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        if (reduceMotion || isNaN(target)) {
+          el.textContent = target.toFixed(decimals);
+          return;
+        }
+        const duration = 1100;
+        const startTime = performance.now();
+        function step(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = (target * eased).toFixed(decimals);
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('is-visible'));
+        counters.forEach(animateCounter);
+        return;
+      }
+
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            entry.target.querySelectorAll('[data-count]').forEach(animateCounter);
+            if (entry.target.hasAttribute('data-count')) animateCounter(entry.target);
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+
+      els.forEach(el => io.observe(el));
+      counters.forEach(c => io.observe(c));
+    })();
+
+    // Subtle sunlit pointer glow & card spotlight
+    (function initGlowTracking() {
+      if (window.matchMedia('(pointer: coarse)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const cursorGlow = document.getElementById('cursorGlow');
+      let mouseX = -9999, mouseY = -9999, glowX = -9999, glowY = -9999, started = false;
+      window.addEventListener('mousemove', e => {
+        mouseX = e.clientX; mouseY = e.clientY;
+        if (!started && cursorGlow) { glowX = mouseX; glowY = mouseY; started = true; cursorGlow.classList.add('is-visible'); }
+      }, { passive: true });
+      document.addEventListener('mouseleave', () => { if (cursorGlow) cursorGlow.classList.remove('is-visible'); });
+      document.addEventListener('mouseenter', () => { if (started && cursorGlow) cursorGlow.classList.add('is-visible'); });
+      function animateGlow() {
+        if (started && cursorGlow) {
+          glowX += (mouseX - glowX) * 0.12;
+          glowY += (mouseY - glowY) * 0.12;
+          cursorGlow.style.transform = `translate3d(${glowX - 240}px, ${glowY - 240}px, 0)`;
+        }
+        requestAnimationFrame(animateGlow);
+      }
+      requestAnimationFrame(animateGlow);
+
+      document.querySelectorAll('.glow-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        }, { passive: true });
+      });
+    })();
+
+    // Wood-fired Kuban oven (hearth) effects: rising embers, glowing sparks with tails & soft warm steam
+    (function initHearthEffects() {
+      const canvas = document.getElementById('hearthCanvas');
+      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      let width = 0, height = 0;
+      const isMobile = window.innerWidth < 600;
+      const isTablet = window.innerWidth < 900;
+      const EMBER_COUNT = isMobile ? 16 : (isTablet ? 32 : 50);
+      const WISP_COUNT = isMobile ? 4 : (isTablet ? 8 : 12);
+
+      const embers = [];
+      const wisps = [];
+      const burstSparks = [];
+
+      let pointerX = -9999, pointerY = -9999;
+      const isCoarse = window.matchMedia('(pointer: coarse)').matches;
+      if (!isCoarse) {
+        window.addEventListener('mousemove', e => {
+          pointerX = e.clientX;
+          pointerY = e.clientY;
+        }, { passive: true });
+        document.addEventListener('mouseleave', () => {
+          pointerX = -9999;
+          pointerY = -9999;
+        });
+      }
+
+      const PALETTES = [
+        // Deep terracotta-orange coal
+        { core: [255, 226, 152], mid: [232, 102, 30], outer: [168, 42, 22] },
+        // Bright golden hearth spark
+        { core: [255, 240, 186], mid: [236, 146, 44], outer: [194, 88, 28] },
+        // Warm crimson-amber ember
+        { core: [255, 210, 140], mid: [212, 74, 28], outer: [143, 45, 34] }
+      ];
+
+      function resize() {
+        const maxDpr = window.innerWidth < 600 ? 1.5 : 2;
+        const dpr = Math.min(window.devicePixelRatio || 1, maxDpr);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function createEmber(randomY) {
+        const palette = PALETTES[Math.floor(Math.random() * PALETTES.length)];
+        const isBigCoal = Math.random() < 0.22;
+        return {
+          x: Math.random() * width,
+          y: randomY ? Math.random() * height : height + 10 + Math.random() * 80,
+          px: 0,
+          py: 0,
+          r: isBigCoal ? (1.8 + Math.random() * 1.9) : (0.9 + Math.random() * 1.4),
+          vy: isBigCoal ? (0.35 + Math.random() * 0.55) : (0.55 + Math.random() * 0.95),
+          vx: (Math.random() - 0.5) * 0.35,
+          swayAmp: 0.22 + Math.random() * 0.55,
+          swayFreq: 0.7 + Math.random() * 1.3,
+          phase: Math.random() * Math.PI * 2,
+          flickerSpeed: 2.2 + Math.random() * 3.8,
+          alpha: isBigCoal ? (0.48 + Math.random() * 0.32) : (0.34 + Math.random() * 0.40),
+          palette: palette,
+          hasTail: Math.random() < 0.65
+        };
+      }
+
+      function createWisp(randomY) {
+        return {
+          x: width * (0.1 + Math.random() * 0.8),
+          y: randomY ? height * (0.35 + Math.random() * 0.75) : height + 70 + Math.random() * 90,
+          r: (isMobile ? 55 : 85) + Math.random() * (isMobile ? 55 : 95),
+          vy: 0.18 + Math.random() * 0.24,
+          vx: (Math.random() - 0.5) * 0.18,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.032 + Math.random() * 0.036,
+          warmth: Math.random() < 0.55
+        };
+      }
+
+      function spawnSparkBurst(x, y, count) {
+        if (burstSparks.length > 48) return;
+        for (let i = 0; i < count; i++) {
+          const angle = -Math.PI / 2 + (Math.random() - 0.5) * 2.1;
+          const speed = 0.8 + Math.random() * 2.4;
+          const palette = PALETTES[Math.floor(Math.random() * PALETTES.length)];
+          burstSparks.push({
+            x: x + (Math.random() - 0.5) * 26,
+            y: y + (Math.random() - 0.5) * 10,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 0.4,
+            r: 1.0 + Math.random() * 1.5,
+            life: 1.0,
+            decay: 0.018 + Math.random() * 0.022,
+            palette: palette
+          });
+        }
+      }
+
+      // Gentle ember burst when interacting with primary buttons
+      document.querySelectorAll('.btn-primary').forEach(btn => {
+        btn.addEventListener('mouseenter', e => {
+          if (isCoarse) return;
+          const rect = btn.getBoundingClientRect();
+          spawnSparkBurst(rect.left + rect.width * (0.3 + Math.random() * 0.4), rect.top + rect.height * 0.35, 7);
+        });
+        btn.addEventListener('click', e => {
+          const rect = btn.getBoundingClientRect();
+          const cx = e.clientX || (rect.left + rect.width / 2);
+          const cy = e.clientY || (rect.top + rect.height / 2);
+          spawnSparkBurst(cx, cy, 11);
+        });
+      });
+
+      resize();
+      for (let i = 0; i < EMBER_COUNT; i++) {
+        const e = createEmber(true);
+        e.px = e.x;
+        e.py = e.y;
+        embers.push(e);
+      }
+      for (let i = 0; i < WISP_COUNT; i++) {
+        wisps.push(createWisp(true));
+      }
+      window.addEventListener('resize', resize, { passive: true });
+
+      let t = 0;
+      function draw() {
+        if (document.hidden) {
+          requestAnimationFrame(draw);
+          return;
+        }
+        t += 0.016;
+        ctx.clearRect(0, 0, width, height);
+
+        // 1. Soft rising warm oven steam / smoke wisps
+        for (let i = 0; i < wisps.length; i++) {
+          const w = wisps[i];
+          w.y -= w.vy;
+          w.x += w.vx + Math.sin(t * 0.45 + w.phase) * 0.25;
+          w.r += 0.05;
+          const heightRatio = Math.max(0, Math.min(1, w.y / height));
+          // Fade in near bottom, fade out gently by upper third
+          const fade = Math.sin(Math.min(1, Math.max(0, (w.y - height * 0.15) / (height * 0.85))) * Math.PI);
+          const a = w.alpha * Math.max(0, fade);
+
+          if (w.y < height * 0.1 || a <= 0.001 && w.y < height * 0.5) {
+            wisps[i] = createWisp(false);
+            continue;
+          }
+
+          if (a > 0.002) {
+            const grad = ctx.createRadialGradient(w.x, w.y, 0, w.x, w.y, w.r);
+            if (w.warmth) {
+              grad.addColorStop(0, `rgba(232, 134, 62, ${(a * 1.15).toFixed(4)})`);
+              grad.addColorStop(0.55, `rgba(218, 168, 108, ${(a * 0.5).toFixed(4)})`);
+              grad.addColorStop(1, 'rgba(218, 168, 108, 0)');
+            } else {
+              grad.addColorStop(0, `rgba(255, 248, 236, ${(a * 1.35).toFixed(4)})`);
+              grad.addColorStop(0.55, `rgba(238, 212, 178, ${(a * 0.55).toFixed(4)})`);
+              grad.addColorStop(1, 'rgba(238, 212, 178, 0)');
+            }
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        // 2. Rising wood-fired oven embers & glowing sparks
+        for (let i = 0; i < embers.length; i++) {
+          const p = embers[i];
+          p.px = p.x;
+          p.py = p.y;
+
+          const swirl = Math.sin(t * p.swayFreq + p.phase) * p.swayAmp;
+          p.y -= p.vy;
+          p.x += p.vx + swirl;
+
+          // Subtle draft push when cursor moves near a spark
+          if (pointerX > -100) {
+            const dx = p.x - pointerX;
+            const dy = p.y - pointerY;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < 12000 && distSq > 4) {
+              const dist = Math.sqrt(distSq);
+              const push = (1 - dist / 110) * 0.75;
+              p.x += (dx / dist) * push;
+              p.y += (dy / dist) * push * 0.5 - 0.18;
+            }
+          }
+
+          if (p.y < -30 || p.x < -50 || p.x > width + 50) {
+            const fresh = createEmber(false);
+            fresh.px = fresh.x;
+            fresh.py = fresh.y;
+            embers[i] = fresh;
+            continue;
+          }
+
+          // Stronger ember brightness in lower 65%, softly cools & fades toward top
+          const yNorm = Math.max(0, Math.min(1, p.y / height));
+          const altitudeFade = Math.min(1, yNorm * 1.45) * (yNorm > 0.94 ? (1 - yNorm) / 0.06 : 1);
+          const flicker = 0.58 + 0.42 * Math.sin(t * p.flickerSpeed + p.phase);
+          const a = p.alpha * flicker * Math.max(0, altitudeFade);
+
+          if (a <= 0.015) continue;
+
+          const { core, mid, outer } = p.palette;
+
+          // Warm motion tail
+          if (p.hasTail) {
+            const tailX = p.x - (p.x - p.px) * 5.2;
+            const tailY = p.y - (p.y - p.py) * 5.2;
+            const tailGrad = ctx.createLinearGradient(p.x, p.y, tailX, tailY);
+            tailGrad.addColorStop(0, `rgba(${mid[0]}, ${mid[1]}, ${mid[2]}, ${(a * 0.62).toFixed(3)})`);
+            tailGrad.addColorStop(1, `rgba(${outer[0]}, ${outer[1]}, ${outer[2]}, 0)`);
+            ctx.strokeStyle = tailGrad;
+            ctx.lineWidth = Math.max(0.8, p.r * 0.95);
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(tailX, tailY);
+            ctx.stroke();
+          }
+
+          // Glowing ember halo + hot core
+          const haloR = p.r * 4.6;
+          const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, haloR);
+          grad.addColorStop(0, `rgba(${core[0]}, ${core[1]}, ${core[2]}, ${Math.min(1, a * 1.15).toFixed(3)})`);
+          grad.addColorStop(0.28, `rgba(${mid[0]}, ${mid[1]}, ${mid[2]}, ${(a * 0.82).toFixed(3)})`);
+          grad.addColorStop(0.65, `rgba(${outer[0]}, ${outer[1]}, ${outer[2]}, ${(a * 0.28).toFixed(3)})`);
+          grad.addColorStop(1, `rgba(${outer[0]}, ${outer[1]}, ${outer[2]}, 0)`);
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, haloR, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 3. Interactive CTA burst sparks
+        for (let i = burstSparks.length - 1; i >= 0; i--) {
+          const s = burstSparks[i];
+          const prevX = s.x;
+          const prevY = s.y;
+          s.x += s.vx;
+          s.y += s.vy;
+          s.vy -= 0.025; // buoyant warm air lift
+          s.vx *= 0.975;
+          s.life -= s.decay;
+
+          if (s.life <= 0) {
+            burstSparks.splice(i, 1);
+            continue;
+          }
+
+          const a = s.life * 0.85;
+          const { core, mid, outer } = s.palette;
+
+          ctx.strokeStyle = `rgba(${mid[0]}, ${mid[1]}, ${mid[2]}, ${(a * 0.6).toFixed(3)})`;
+          ctx.lineWidth = s.r * 0.9;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(s.x, s.y);
+          ctx.lineTo(prevX - s.vx * 1.6, prevY - s.vy * 1.6);
+          ctx.stroke();
+
+          const grad = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 3.8);
+          grad.addColorStop(0, `rgba(${core[0]}, ${core[1]}, ${core[2]}, ${a.toFixed(3)})`);
+          grad.addColorStop(0.4, `rgba(${mid[0]}, ${mid[1]}, ${mid[2]}, ${(a * 0.68).toFixed(3)})`);
+          grad.addColorStop(1, `rgba(${outer[0]}, ${outer[1]}, ${outer[2]}, 0)`);
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r * 3.8, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>
